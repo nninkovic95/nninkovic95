@@ -1,14 +1,14 @@
 # SleepNoMore
 
-AI engineer, formerly back-end. I build a Hyprland desktop shell that themes itself from your wallpaper, and a Claude Code mod that shows your usage limits and reset countdowns above the prompt.
+AI engineer, formerly back-end. My side projects: sleepyshell, the modular Hyprland desktop shell I use every day, with three floating islands and themes generated from your wallpaper; and a Claude Code mod that shows your usage limits and reset countdowns above the prompt.
 
-**Start with [sleepyshell](https://github.com/nninkovic95/sleepyshell):** a complete desktop shell for Hyprland, with floating islands, a control centre, notifications, a lock screen and a full settings app, all themed from your wallpaper.
+**Start with [sleepyshell](https://github.com/nninkovic95/sleepyshell):** a modular desktop shell for Hyprland, meant to be easy to use and to customise: three floating islands, a control centre, notifications, a lock screen and a full settings app, all themed from your wallpaper.
 
 [![sleepyshell, slide by slide: the desktop, the control centre, the notification list, the settings app, a new theme and the lock screen](https://github.com/nninkovic95/sleepyshell/raw/main/assets/clips/hero.webp)](https://github.com/nninkovic95/sleepyshell)
 
 ## Projects
 
-- [sleepyshell](https://github.com/nninkovic95/sleepyshell): the desktop shell above, in Quickshell and Python with no build step. A [test kit](https://github.com/nninkovic95/sleepyshell/blob/main/tests/README.md) previews and deploys a change with a backup and automatic rollback, in [`deploy.sh`](https://github.com/nninkovic95/sleepyshell/blob/main/tests/deploy.sh).
+- [sleepyshell](https://github.com/nninkovic95/sleepyshell): the desktop shell above, in Quickshell and Python with no build step, with its own updater. A [test kit](https://github.com/nninkovic95/sleepyshell/blob/main/tests/README.md) previews and deploys a change with a backup and automatic rollback, in [`deploy.sh`](https://github.com/nninkovic95/sleepyshell/blob/main/tests/deploy.sh).
 - [clawd-band](https://github.com/nninkovic95/clawd-band): a Claude Code mod that puts an animated pixel-art Clawd, the weekly and five-hour usage bars, and their reset countdowns above the prompt.
 - [greetd-qsgreeter](https://github.com/nninkovic95/greetd-qsgreeter): a QuickShell login greeter for greetd, reworked from taleroangel's original with a Hyprland setup, full keyboard use, PAM error messages, CI and an AUR package.
 - [LLM Wiki](https://gist.github.com/5c92a6f112e50b39d3664722050df089): how I keep a technical knowledge base for my machine with Claude Code, built on Karpathy's pattern.
